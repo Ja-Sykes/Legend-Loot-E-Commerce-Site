@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://localhost:9000/api/admin/orders
+method: GET
+headers:
+  au: ""
+  Authorization: "{{bearer_token_0isw}}"
+order: 3000

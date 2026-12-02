@@ -1,0 +1,12 @@
+$kind: http-request
+description: ""
+url: http://localhost:9000/api/users/profile
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: '{{bearer_token_02bs}}'
+body:
+  type: json
+  content: ""
+order: 3000

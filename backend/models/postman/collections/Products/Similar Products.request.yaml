@@ -1,0 +1,8 @@
+$kind: http-request
+url: http://localhost:9000/api/products/similar/:id
+method: GET
+pathVariables:
+  - key: id
+    value: 6b0ae9ac8c6b90bee453a79b
+    description: ""
+order: 6000

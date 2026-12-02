@@ -1,0 +1,19 @@
+$kind: http-request
+url: http://localhost:9000/api/cart
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"userId\": \"6b0ae9ab8c6b90bee453a77a\",\r
+
+    \    \"productId\": \"6b0ae9ac8c6b90bee453a77b\",\r
+
+    \    \"size\": \"M\",\r
+
+    \    \"color\": \"red\",\r
+
+    \    \"quantity\": 2\r
+
+    }"
+order: 2000

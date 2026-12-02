@@ -1,0 +1,19 @@
+$kind: http-request
+url: http://localhost:9000/api/admin/users/:id
+method: DELETE
+headers:
+  Authorization: "{{bearer_token_1b80}}"
+pathVariables:
+  - key: id
+    value: 6b0c61f1b548a4b6b3996074
+    description: ""
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Jaden\",\r
+
+    \    \"email\": \"jaden@gmail.com\"\r
+
+    }"
+order: 3465

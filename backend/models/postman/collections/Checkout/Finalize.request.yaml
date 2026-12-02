@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://localhost:9000/api/checkout/:id/finalize
+method: POST
+headers:
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiNmIwYjM0N2YxMmUyMTIwZGEwZWJkZmM0Iiwicm9sZSI6ImN1c3RvbWVyIn0sImlhdCI6MTc5NTkxOTE0NywiZXhwIjoxNzk2MDYzMTQ3fQ.hIIkvreCvfHqi0z3gttvqOSvsjvlv-6xf-jWqOSsGs8
+pathVariables:
+  id: 6b0b896733663a1d55bc1261
+body:
+  type: json
+  content: ""
+order: 3000

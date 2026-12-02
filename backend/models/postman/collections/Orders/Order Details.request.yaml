@@ -1,0 +1,9 @@
+$kind: http-request
+url: http://localhost:9000/api/orders/:id
+method: GET
+headers:
+  "": "{{bearer_token_10x6}}"
+pathVariables:
+  - key: id
+    value: 6b0b8e22c4333d92dfb3d5ad
+order: 1543

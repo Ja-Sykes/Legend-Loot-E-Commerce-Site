@@ -1,0 +1,22 @@
+$kind: http-request
+url: http://localhost:9000/api/checkout/:id/pay
+method: PUT
+headers:
+  Authorization: "{{bearer_token_1ajp}}"
+pathVariables:
+  - key: id
+    value: 6b0b896733663a1d55bc1261
+    description: ""
+body:
+  type: json
+  content: |-
+    {
+        "paymentStatus": "paid",
+        "paymentDetails": {
+            "transactionId": "txn_123456789",
+            "paymentGateway": "PayPal",
+            "amount": 19,
+            "currency": "USD"
+        }
+    }
+order: 2000

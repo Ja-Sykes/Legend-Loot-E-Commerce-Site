@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:9000/api/products/6b0adcb59c7b22d9b88cd388
+method: PUT
+headers:
+  Authorization: "{{bearer_token_0ll0}}"
+body:
+  type: json
+  content: "{\r
+
+    \    \"sizes\": [\"S\", \"M\"]\r
+
+    }"
+order: 2000

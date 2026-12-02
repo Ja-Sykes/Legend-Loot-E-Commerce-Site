@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:9000/api/admin/users
+method: PUT
+headers:
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoiNmIwYjM0N2YxMmUyMTIwZGEwZWJkZmM0Iiwicm9sZSI6ImFkbWluIn0sImlhdCI6MTc5NTk3Mjg4MCwiZXhwIjoxNzk2MTE2ODgwfQ.QXuXpSiRytLJF1aU1BUd5--orKDQZwhswdA0qIzzLZk
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Jaden\",\r
+
+    \    \"email\": \"jaden@gmail.com\"\r
+
+    }"
+order: 4000

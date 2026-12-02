@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:9000/api/cart/merge
+method: POST
+headers:
+  Authorization: "{{bearer_token_052w}}"
+body:
+  type: json
+  content: "{\r
+
+    \    \"guestId\": \"guest_1795896380025\"\r
+
+    }"
+order: 5000

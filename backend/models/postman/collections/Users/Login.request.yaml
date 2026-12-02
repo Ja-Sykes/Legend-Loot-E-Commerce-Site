@@ -1,0 +1,21 @@
+$kind: http-request
+description: ""
+url: http://localhost:9000/api/users/Login
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\": \"john1@example.net\",\r
+
+    \    \"password\": \"123456\"\r
+
+    }"
+order: 2000
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      if (pm.response.code === 200) {
+        pm.collectionVariables.set('bearer_token_02bs', pm.response.json().token);
+      }

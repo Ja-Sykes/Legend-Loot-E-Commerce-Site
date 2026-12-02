@@ -1,0 +1,6 @@
+$kind: http-request
+url: http://localhost:9000/api/products/6b0adcb59c7b22d9b88cd388
+method: DELETE
+headers:
+  Authorization: "{{bearer_token_0ll0}}"
+order: 3000

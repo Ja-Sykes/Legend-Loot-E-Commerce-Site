@@ -1,0 +1,33 @@
+$kind: http-request
+url: http://localhost:9000/api/products/?search=Classic Oxford
+method: GET
+queryParams:
+  - key: category
+    value: Top Wear
+    disabled: true
+    description: ""
+  - key: material
+    value: Cotton
+    disabled: true
+    description: ""
+  - key: gender
+    value: Women
+    disabled: true
+    description: ""
+  - key: search
+    value: Classic Oxford
+    disabled: false
+    description: ""
+  - key: sortBy
+    value: priceDesc
+    disabled: true
+    description: ""
+  - key: minPrice
+    value: "50"
+    disabled: true
+    description: ""
+  - key: maxPrice
+    value: "70"
+    disabled: true
+    description: ""
+order: 4000

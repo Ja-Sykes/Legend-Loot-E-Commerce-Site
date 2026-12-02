@@ -1,0 +1,76 @@
+$kind: http-request
+description: ""
+url: http://localhost:9000/api/products
+method: POST
+headers:
+  Authorization: "{{bearer_token_02l4}}"
+body:
+  type: json
+  content: "{\r
+
+    \  \"name\": \"Classic Denim Jeans\",\r
+
+    \  \"description\": \"A timeless denim jacket perfect for any season. Comfortable fit and durable material.\",\r
+
+    \  \"price\": 59.99,\r
+
+    \  \"discountPrice\": 49.99,\r
+
+    \  \"countInStock\": 200,\r
+
+    \  \"category\": \"Apparel\",\r
+
+    \  \"brand\": \"UrbanWear\",\r
+
+    \  \"sizes\": [\"XS\", \"S\", \"M\", \"L\", \"XL\"],\r
+
+    \  \"colors\": [\"Blue\", \"Black\"],\r
+
+    \  \"collections\": \"Spring Collection\",\r
+
+    \  \"material\": \"Denim\",\r
+
+    \  \"gender\": \"Unisex\",\r
+
+    \  \"images\": [\r
+
+    \    {\r
+
+    \      \"url\": \"https://picsum.photos/seed/denim1/500/500\",\r
+
+    \      \"altText\": \"Front view of the denim jacket\"\r
+
+    \    },\r
+
+    \    {\r
+
+    \      \"url\": \"https://picsum.photos/seed/denim2/500/500\",\r
+
+    \      \"altText\": \"Back view of the denim jacket\"\r
+
+    \    }\r
+
+    \  ],\r
+
+    \  \"isFeatured\": true,\r
+
+    \  \"isPublished\": true,\r
+
+    \  \"tags\": [\"denim\", \"jacket\", \"casual\", \"spring\"],\r
+
+    \  \"dimensions\": {\r
+
+    \    \"length\": 12,\r
+
+    \    \"width\": 8,\r
+
+    \    \"height\": 1\r
+
+    \  },\r
+
+    \  \"weight\": 1.5,\r
+
+    \  \"sku\": \"CLTH123456\"\r
+
+    }"
+order: 1000
